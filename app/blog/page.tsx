@@ -49,7 +49,7 @@ export default function Blog() {
     }
   ]
 
-  const blogPosts = [
+  const blogPostDetails = [
     {
       id: 1,
       title: 'Getting Started with Next.js 14: A Complete Guide',
