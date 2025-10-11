@@ -556,7 +556,7 @@ export default function Home() {
               data-aos-delay="200"
               className="relative flex items-center mb-12 justify-start"
             >
-              <div className='md:d-flex d-block'>
+            
               <div className="w-full max-w-md pr-8">
                 <div className="bg-white dark:bg-card border border-gray-200 dark:border-border rounded-lg p-6 hover:shadow-lg transition-all duration-300">
                   <div className="flex items-center mb-3">
@@ -565,23 +565,12 @@ export default function Home() {
                     </div>
                     <span className="text-primary font-semibold">2024 - Past</span>
                   </div>
-                  <h4 className="text-xl font-semibold mb-2 text-gray-900 dark:text-foreground">Front End Developer at Websolave</h4>
+                  <h4 className="text-xl font-semibold mb-2 text-gray-900 dark:text-foreground">Front End Developer at Websolave,ESCASA</h4>
                   <p className="text-gray-600 dark:text-muted-foreground leading-relaxed">Developed full-stack applications using MERN stack, built RESTful APIs with Node.js and Express.js, managed MongoDB databases, and created responsive frontends with React.js and Tailwind CSS.</p>
                 </div>
               </div>
-               <div className="w-full max-w-md pr-8">
-                <div className="bg-white dark:bg-card border border-gray-200 dark:border-border rounded-lg p-6 hover:shadow-lg transition-all duration-300">
-                  <div className="flex items-center mb-3">
-                    <div className="p-2 bg-primary/10 rounded-full mr-3">
-                      <FiBriefcase className="text-primary" size={20} />
-                    </div>
-                    <span className="text-primary font-semibold">2025 - Present</span>
-                  </div>
-                  <h4 className="text-xl font-semibold mb-2 text-gray-900 dark:text-foreground">MERN Stack Developer at ESCASA</h4>
-                  <p className="text-gray-600 dark:text-muted-foreground leading-relaxed">Developed full-stack applications using MERN stack, built RESTful APIs with Node.js and Express.js, managed MongoDB databases, and created responsive frontends with React.js and Tailwind CSS.</p>
-                </div>
-              </div>
-              </div>
+            
+              
               <div className="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-primary rounded-full border-4 border-white dark:border-background shadow-lg"></div>
             </div>
           </div>
