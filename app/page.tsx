@@ -128,7 +128,7 @@ export default function Home() {
   const testimonials = [
     {
       id: 1,
-      name: 'Sarah Johnson',
+      name: 'Umer Asif',
       role: 'Product Manager',
       company: 'TechStart Inc.',
       content: 'Ahsan delivered an exceptional React.js application that exceeded our expectations. His attention to detail and technical expertise is outstanding.',
@@ -137,7 +137,7 @@ export default function Home() {
     },
     {
       id: 2,
-      name: 'Mike Chen',
+      name: 'Raja Umer',
       role: 'Startup Founder',
       company: 'InnovateLab',
       content: 'Working with Ahsan was a great experience. He transformed our design into a beautiful, responsive website that performs perfectly on all devices.',
@@ -146,7 +146,7 @@ export default function Home() {
     },
     {
       id: 3,
-      name: 'Emily Rodriguez',
+      name: 'Haroon Ahmed',
       role: 'Marketing Director',
       company: 'GrowthCo',
       content: 'The landing page Ahsan created for us significantly improved our conversion rates. His understanding of modern web development is impressive.',
@@ -309,7 +309,7 @@ export default function Home() {
                         Ahsan Malik
                       </div>
                       <div className="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-1">
-                        Frontend Developer
+                        MERN Stack Developer
                       </div>
                     </div>
                   </div>
@@ -346,7 +346,7 @@ export default function Home() {
               </h1>
               
               <h2 className="text-lg sm:text-xl lg:text-2xl text-gray-600 dark:text-muted-foreground mb-6 font-medium">
-                Full-Stack Developer | MERN Stack Specialist
+                 MERN Stack Developer || Next.js
               </h2>
               
               <p className="text-base sm:text-lg text-gray-600 dark:text-muted-foreground mb-8 max-w-2xl leading-relaxed mx-auto lg:mx-0">
@@ -359,7 +359,7 @@ export default function Home() {
                   Get In Touch
                   <FiArrowRight />
                 </a>
-                <a href="/resume.pdf" download className="btn-outline btn-hover btn-magnetic btn-ripple shadow-md hover:shadow-lg">
+                <a href="/AHSAN MERN.pdf" download className="btn-outline btn-hover btn-magnetic btn-ripple shadow-md hover:shadow-lg">
                   Download Resume
                   <FiDownload />
                 </a>
@@ -426,7 +426,7 @@ export default function Home() {
               </h2>
               
               <p className="text-lg text-gray-600 dark:text-muted-foreground mb-6 leading-relaxed">
-                I'm a passionate Frontend Developer with 2+ years of hands-on experience 
+                I'm a passionate MERN Stack Developer with 2+ years of hands-on experience 
                 in building modern, responsive web applications. My journey in web development 
                 started with a curiosity about how websites work, and it has evolved into 
                 a deep passion for creating user-friendly digital experiences.
@@ -476,8 +476,8 @@ export default function Home() {
                   <div className="w-64 h-80 sm:w-72 sm:h-96 md:w-80 md:h-[400px] lg:w-96 lg:h-[500px] rounded-lg bg-gradient-to-br from-primary/20 via-accent/20 to-primary/10 flex items-center justify-center border-2 border-primary/20">
                     <div className="text-center px-4">
                       <FiCode className="text-primary mx-auto mb-3 sm:mb-4" size={60} />
-                      <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-primary mb-2">Full-Stack Developer</h3>
-                      <p className="text-sm sm:text-base text-gray-600 dark:text-muted-foreground">MERN Stack • Next.js • TypeScript</p>
+                      <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-primary mb-2">MERN Stack Developer</h3>
+                      <p className="text-sm sm:text-base text-gray-600 dark:text-muted-foreground"> Next.js • TypeScript</p>
                     </div>
                   </div>
                 </div>
@@ -562,9 +562,21 @@ export default function Home() {
                     <div className="p-2 bg-primary/10 rounded-full mr-3">
                       <FiBriefcase className="text-primary" size={20} />
                     </div>
-                    <span className="text-primary font-semibold">2024 - Present</span>
+                    <span className="text-primary font-semibold">2024 - Past</span>
                   </div>
-                  <h4 className="text-xl font-semibold mb-2 text-gray-900 dark:text-foreground">Full-Stack Developer at Websolave</h4>
+                  <h4 className="text-xl font-semibold mb-2 text-gray-900 dark:text-foreground">Front End Developer at Websolave</h4>
+                  <p className="text-gray-600 dark:text-muted-foreground leading-relaxed">Developed full-stack applications using MERN stack, built RESTful APIs with Node.js and Express.js, managed MongoDB databases, and created responsive frontends with React.js and Tailwind CSS.</p>
+                </div>
+              </div>
+               <div className="w-full max-w-md pr-8">
+                <div className="bg-white dark:bg-card border border-gray-200 dark:border-border rounded-lg p-6 hover:shadow-lg transition-all duration-300">
+                  <div className="flex items-center mb-3">
+                    <div className="p-2 bg-primary/10 rounded-full mr-3">
+                      <FiBriefcase className="text-primary" size={20} />
+                    </div>
+                    <span className="text-primary font-semibold">2025 - Present</span>
+                  </div>
+                  <h4 className="text-xl font-semibold mb-2 text-gray-900 dark:text-foreground">MERN Stack Developer at ESCASA</h4>
                   <p className="text-gray-600 dark:text-muted-foreground leading-relaxed">Developed full-stack applications using MERN stack, built RESTful APIs with Node.js and Express.js, managed MongoDB databases, and created responsive frontends with React.js and Tailwind CSS.</p>
                 </div>
               </div>
@@ -582,13 +594,6 @@ export default function Home() {
             data-aos-delay="100"
             className="text-center mb-12"
           >
-            <h2 className="text-3xl sm:text-4xl font-bold mb-6">
-              My <span className="gradient-text">Projects</span>
-            </h2>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-              Here's a collection of projects I've worked on, showcasing my skills in 
-              frontend development, responsive design, and modern web technologies.
-            </p>
           </div>
 
           {/* Filter Buttons */}
@@ -801,9 +806,9 @@ export default function Home() {
           {/* Stats */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-16">
             {[
-              { number: '25+', label: 'Happy Clients' },
-              { number: '50+', label: 'Projects Completed' },
-              { number: '4.9/5', label: 'Average Rating' },
+              { number: '10+', label: 'Happy Clients' },
+              { number: '15+', label: 'Projects Completed' },
+              { number: '4.3/5', label: 'Average Rating' },
               { number: '100%', label: 'Client Satisfaction' }
             ].map((stat, index) => (
               <div

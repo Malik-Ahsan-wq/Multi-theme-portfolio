@@ -100,13 +100,7 @@ export default function Projects() {
             transition={{ duration: 0.8 }}
             className="text-center mb-12"
           >
-            <h1 className="text-4xl sm:text-5xl font-bold mb-6">
-              My <span className="gradient-text">Projects</span>
-            </h1>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-              Here's a collection of projects I've worked on, showcasing my skills in 
-              frontend development, responsive design, and modern web technologies.
-            </p>
+         
           </motion.div>
         </div>
       </section>
