@@ -19,8 +19,8 @@ export const metadata: Metadata = {
     apple: '/apple-icon.png',
   },
   openGraph: {
-    title: 'Ahsan Bashir - Frontend Developer',
-    description: 'Professional Frontend Developer Portfolio',
+    title: 'Ahsan Bashir - MERN Stack Developer Portfolio',
+    description: 'Professional MERN Stack Developer Portfolio',
     url: 'https://portfolio-one-green-77.vercel.app',
     siteName: 'Ahsan Bashir Portfolio',
     images: [
