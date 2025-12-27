@@ -52,6 +52,18 @@ export function Navbar() {
     return () => observer.disconnect()
   }, [])
 
+  // Lock body scroll when mobile menu is open
+  useEffect(() => {
+    if (isMenuOpen) {
+      document.body.style.overflow = 'hidden'
+    } else {
+      document.body.style.overflow = 'unset'
+    }
+    return () => {
+      document.body.style.overflow = 'unset'
+    }
+  }, [isMenuOpen])
+
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId)
     if (element) {
@@ -162,28 +174,28 @@ export function Navbar() {
             </button>
           </div>
         </div>
-
-        {/* Mobile Navigation Menu */}
-        {isMenuOpen && (
-          <div className="md:hidden absolute top-16 left-0 right-0 bg-background/95 backdrop-blur-md border-b border-border shadow-lg">
-            <div className="px-4 py-4 space-y-2">
-              {navItems.map((item) => (
-                <button
-                  key={item.id}
-                  onClick={() => scrollToSection(item.id)}
-                  className={`w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-300 transform hover:scale-105 ${
-                    activeSection === item.id
-                      ? 'bg-primary text-primary-foreground shadow-lg'
-                      : 'text-foreground hover:bg-accent hover:text-accent-foreground'
-                  }`}
-                >
-                  {item.label}
-                </button>
-              ))}
-            </div>
-          </div>
-        )}
       </div>
+
+      {/* Mobile Navigation Menu */}
+      {isMenuOpen && (
+        <div className="md:hidden absolute top-16 left-0 w-full h-[calc(100vh-4rem)] bg-background border-t border-border shadow-lg overflow-y-auto z-40">
+          <div className="flex flex-col px-4 py-6 space-y-4">
+            {navItems.map((item) => (
+              <button
+                key={item.id}
+                onClick={() => scrollToSection(item.id)}
+                className={`w-full text-left px-4 py-4 rounded-xl text-lg font-medium transition-all duration-300 transform active:scale-95 ${
+                  activeSection === item.id
+                    ? 'bg-primary text-primary-foreground shadow-lg'
+                    : 'text-foreground hover:bg-accent hover:text-accent-foreground border border-transparent hover:border-border'
+                }`}
+              >
+                {item.label}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
     </nav>
   )
 }
